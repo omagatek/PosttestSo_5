@@ -1,1 +1,5 @@
 4247-34-33
+Di atas ini adalah hasil dari 18 pergeseran 
+dimana berasal dari kata kata 
+2025-12-11
+dengan menggunakan metode rotasi byte sederhana dimana saya merotasi seluruh byte ascii
